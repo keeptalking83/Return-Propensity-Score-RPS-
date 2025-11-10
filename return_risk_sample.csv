@@ -1,0 +1,201 @@
+order_id,order_date,customer_id,product_id,brand,category,size,material,price,discount_rate,shipping_method,days_to_ship,region,account_age_days,prev_orders,prev_returns,customer_return_rate,brand_return_rate,product_return_rate,size_fit_mismatch_rate,size_guide_viewed,size_reco_clicked,images_count,rating_last_purchase,review_len_chars,return_policy_lenient,seasonal,items_in_cart,cart_value,label_returned
+ORD1000,2025-10-24,CUST202,PRD679,NordicWear,Tshirt,XXL,Cotton,2865.93,0.21,express,3,Ege,5,3,0,0.0,0.19,0.02,0.04,0,0,4,,15,1,0,1,2418.68,0
+ORD1001,2025-06-18,CUST200,PRD550,NordicWear,Jacket,S,Softshell,2135.83,0.44,express,3,Marmara,47,4,0,0.0,0.16,0.05,0.15,0,0,2,5.0,168,0,1,2,2414.25,0
+ORD1002,2025-07-12,CUST161,PRD539,PeakLayer,Jacket,S,Wool Blend,2579.24,0.16,standard,2,Doğu Anadolu,63,1,0,0.0,0.09,0.09,0.25,0,1,2,2.0,119,0,0,2,4415.85,0
+ORD1003,2025-08-29,CUST198,PRD671,UrbanFold,Sneaker,44,Leather,2020.41,0.25,express,1,Güneydoğu Anadolu,257,4,0,0.0,0.16,0.28,0.25,0,0,3,3.0,171,1,0,2,3186.7,0
+ORD1004,2025-06-23,CUST216,PRD633,BlueThread,Jeans,32,Stretch Denim,1531.64,0.29,standard,3,Ege,427,2,0,0.0,0.13,0.18,0.15,1,0,3,3.0,43,0,0,4,4440.77,0
+ORD1005,2025-06-09,CUST212,PRD683,NordicWear,Sneaker,40,Mesh,398.59,0.07,express,2,Güneydoğu Anadolu,429,1,0,0.0,0.18,0.3,0.31,0,0,5,4.0,60,1,0,1,380.88,0
+ORD1006,2025-10-15,CUST158,PRD663,StrideUp,Tshirt,XXL,Cotton,343.79,0.06,express,1,Karadeniz,496,1,0,0.0,0.23,0.06,0.2,0,0,6,5.0,138,0,0,3,1054.25,0
+ORD1007,2025-08-18,CUST123,PRD553,NordicWear,Jacket,L,Softshell,2404.66,0.11,express,2,Karadeniz,19,1,0,0.0,0.11,0.07,0.23,1,0,5,2.0,27,0,1,1,2275.78,0
+ORD1008,2025-05-25,CUST185,PRD618,UrbanFold,Jeans,28,Denim,975.25,0.27,standard,2,Güneydoğu Anadolu,186,4,1,0.25,0.07,0.2,0.28,1,0,6,,198,0,0,2,1497.48,1
+ORD1009,2025-08-19,CUST117,PRD524,StrideUp,Sneaker,45,Mesh,1364.67,0.15,express,1,Ege,52,3,0,0.0,0.29,0.11,0.21,0,0,1,4.0,12,1,0,1,1381.62,0
+ORD1010,2025-08-12,CUST197,PRD565,UrbanFold,Jeans,38,Denim,1482.88,0.06,standard,4,Karadeniz,51,0,0,0.0,0.06,0.25,0.21,1,0,6,1.0,45,1,0,2,2947.17,0
+ORD1011,2025-09-27,CUST162,PRD518,UrbanFold,Hoodie,XL,French Terry,1484.22,0.22,express,2,Akdeniz,34,1,1,1.0,0.2,0.18,0.31,0,0,4,4.0,10,1,0,1,1181.23,1
+ORD1012,2025-11-06,CUST161,PRD696,PeakLayer,Hoodie,L,Fleece,1579.27,0.31,standard,2,Ege,172,1,0,0.0,0.18,0.31,0.21,0,0,2,1.0,52,0,0,2,2323.26,1
+ORD1013,2025-08-24,CUST150,PRD670,StrideUp,Tshirt,S,Cotton-Poly,2840.95,0.08,express,1,Ege,69,1,0,0.0,0.23,0.22,0.3,1,0,5,,47,1,0,3,8023.93,1
+ORD1014,2025-09-18,CUST212,PRD595,BlueThread,Sneaker,41,Leather,1219.17,0.49,express,2,Ege,315,3,2,0.67,0.16,0.18,0.4,0,0,1,4.0,14,0,0,3,2060.65,1
+ORD1015,2025-10-04,CUST108,PRD573,PeakLayer,Jeans,38,Stretch Denim,2558.8,0.31,express,3,Karadeniz,90,3,2,0.67,0.19,0.24,0.24,0,0,4,2.0,90,1,0,2,3558.94,1
+ORD1016,2025-08-14,CUST112,PRD625,UrbanFold,Hoodie,XXL,Cotton-Poly,451.02,0.34,express,1,Marmara,365,2,1,0.5,0.19,0.15,0.19,1,0,1,3.0,20,0,0,1,471.9,1
+ORD1017,2025-06-22,CUST173,PRD515,UrbanFold,Sneaker,44,Mesh,2702.71,0.24,standard,4,İç Anadolu,112,2,0,0.0,0.29,0.26,0.33,0,1,5,5.0,32,1,0,2,4149.33,1
+ORD1018,2025-10-13,CUST217,PRD564,BlueThread,Jacket,L,Wool Blend,1596.0,0.09,standard,4,Doğu Anadolu,137,6,0,0.0,0.13,0.08,0.21,1,0,2,4.0,38,0,0,1,1529.3,0
+ORD1019,2025-09-28,CUST200,PRD584,StrideUp,Jeans,28,Denim,2025.28,0.55,express,2,İç Anadolu,168,2,0,0.0,0.28,0.2,0.29,0,0,5,2.0,156,1,0,1,1156.38,0
+ORD1020,2025-09-07,CUST176,PRD625,NordicWear,Jeans,36,Denim,2009.18,0.22,standard,2,Karadeniz,76,3,0,0.0,0.13,0.18,0.14,0,0,5,3.0,5,1,0,1,1739.11,0
+ORD1021,2025-10-21,CUST180,PRD525,StrideUp,Jacket,M,Wool Blend,2643.41,0.22,standard,4,Akdeniz,463,4,2,0.5,0.21,0.07,0.05,0,0,4,1.0,23,1,0,1,2284.49,1
+ORD1022,2025-09-26,CUST167,PRD637,NordicWear,Jacket,L,Nylon,2429.76,0.12,express,1,Marmara,24,3,1,0.33,0.18,0.16,0.15,0,0,4,5.0,5,0,1,1,2152.1,1
+ORD1023,2025-07-31,CUST217,PRD612,UrbanFold,Tshirt,S,Cotton-Poly,1624.02,0.21,standard,4,Marmara,116,4,1,0.25,0.28,0.14,0.19,0,1,5,4.0,3,1,0,1,1453.35,1
+ORD1024,2025-09-15,CUST174,PRD642,NordicWear,Jacket,M,Wool Blend,1572.26,0.1,standard,4,Doğu Anadolu,12,4,0,0.0,0.15,0.19,0.26,0,0,5,4.0,68,1,1,2,2986.09,0
+ORD1025,2025-06-25,CUST162,PRD642,StrideUp,Jacket,XL,Wool Blend,1858.21,0.17,standard,4,Karadeniz,101,3,0,0.0,0.28,0.15,0.25,1,0,4,4.0,86,0,0,3,4712.46,0
+ORD1026,2025-07-04,CUST146,PRD567,StrideUp,Sneaker,45,Synthetic,2249.08,0.11,express,3,İç Anadolu,52,3,1,0.33,0.04,0.24,0.16,0,0,4,4.0,6,0,0,3,6098.65,1
+ORD1027,2025-09-06,CUST150,PRD528,NordicWear,Hoodie,M,French Terry,580.47,0.22,standard,3,Akdeniz,67,3,0,0.0,0.21,0.24,0.16,1,1,2,4.0,150,1,1,1,460.98,0
+ORD1028,2025-07-11,CUST151,PRD697,PeakLayer,Hoodie,S,Cotton-Poly,390.47,0.34,standard,4,Doğu Anadolu,43,6,0,0.0,0.11,0.24,0.15,0,0,1,1.0,38,1,0,3,883.32,0
+ORD1029,2025-05-31,CUST137,PRD678,NordicWear,Jeans,28,Stretch Denim,718.15,0.29,standard,4,Akdeniz,94,0,0,0.0,0.24,0.31,0.31,0,0,5,2.0,63,1,0,1,534.75,1
+ORD1030,2025-07-07,CUST206,PRD643,PeakLayer,Hoodie,XXL,Fleece,1371.4,0.15,express,1,Ege,5,1,0,0.0,0.29,0.11,0.26,0,0,4,5.0,25,0,0,2,2386.26,0
+ORD1031,2025-07-01,CUST207,PRD523,NordicWear,Tshirt,XXL,Cotton-Modal,607.44,0.26,express,4,Akdeniz,243,3,0,0.0,0.25,0.23,0.19,1,0,2,4.0,63,0,0,3,1400.12,0
+ORD1032,2025-08-27,CUST170,PRD637,BlueThread,Tshirt,XXL,Cotton-Modal,2767.91,0.41,standard,1,Marmara,32,2,0,0.0,0.1,0.24,0.11,0,0,2,3.0,184,1,0,1,1768.03,0
+ORD1033,2025-08-08,CUST215,PRD580,NordicWear,Hoodie,M,Fleece,1639.19,0.03,standard,4,Karadeniz,123,4,1,0.25,0.22,0.04,0.12,1,0,2,4.0,44,1,1,1,1829.56,0
+ORD1034,2025-06-29,CUST200,PRD617,StrideUp,Sneaker,41,Synthetic,2019.53,0.38,standard,4,İç Anadolu,9,1,0,0.0,0.34,0.25,0.2,0,0,3,5.0,38,0,0,1,1459.34,1
+ORD1035,2025-06-08,CUST130,PRD651,NordicWear,Jacket,S,Softshell,920.02,0.07,standard,4,Güneydoğu Anadolu,281,4,0,0.0,0.18,0.22,0.14,0,0,4,,87,1,0,3,2672.2,0
+ORD1036,2025-08-26,CUST113,PRD619,BlueThread,Sneaker,41,Leather,1074.55,0.57,express,1,Marmara,44,3,2,0.67,0.14,0.23,0.29,0,0,2,1.0,29,1,0,2,978.19,1
+ORD1037,2025-08-19,CUST119,PRD621,NordicWear,Sneaker,42,Mesh,1716.59,0.25,express,2,Akdeniz,248,0,0,0.0,0.13,0.18,0.25,1,0,1,4.0,5,1,0,1,1468.3,0
+ORD1038,2025-11-08,CUST169,PRD536,PeakLayer,Sneaker,41,Leather,893.49,0.15,standard,6,Akdeniz,313,3,1,0.33,0.22,0.3,0.32,1,0,3,5.0,10,0,0,2,1736.89,1
+ORD1039,2025-05-28,CUST130,PRD581,PeakLayer,Jacket,S,Nylon,2507.51,0.14,express,2,Marmara,172,5,1,0.2,0.16,0.14,0.2,0,1,5,5.0,11,0,1,2,4431.31,1
+ORD1040,2025-09-19,CUST219,PRD549,PeakLayer,Hoodie,S,French Terry,2972.4,0.08,standard,3,Güneydoğu Anadolu,310,3,0,0.0,0.22,0.15,0.28,0,1,6,3.0,8,0,1,2,5710.03,0
+ORD1041,2025-05-31,CUST137,PRD514,UrbanFold,Sneaker,40,Synthetic,2312.76,0.13,standard,4,Karadeniz,114,2,0,0.0,0.03,0.17,0.32,1,1,4,5.0,39,1,0,2,4131.78,0
+ORD1042,2025-05-24,CUST159,PRD562,PeakLayer,Tshirt,L,Cotton,2058.1,0.37,express,1,Akdeniz,90,8,0,0.0,0.13,0.05,0.17,0,1,2,3.0,43,1,0,1,1316.25,0
+ORD1043,2025-11-01,CUST165,PRD665,StrideUp,Hoodie,L,Fleece,1831.36,0.31,express,2,Ege,220,0,1,1.0,0.18,0.1,0.24,1,1,6,4.0,39,0,0,2,2665.53,1
+ORD1044,2025-09-08,CUST140,PRD687,StrideUp,Tshirt,XS,Cotton-Poly,2274.29,0.4,express,1,Karadeniz,193,3,0,0.0,0.21,0.13,0.05,1,0,5,5.0,59,0,0,2,2864.97,0
+ORD1045,2025-06-08,CUST204,PRD663,NordicWear,Jacket,M,Softshell,378.37,0.63,express,1,Ege,87,4,0,0.0,0.1,0.25,0.02,0,0,6,5.0,35,1,0,2,369.8,0
+ORD1046,2025-07-15,CUST127,PRD565,StrideUp,Jeans,30,Stretch Denim,2615.56,0.16,express,3,Güneydoğu Anadolu,48,3,1,0.33,0.14,0.37,0.15,1,0,6,2.0,2,0,0,1,2408.11,1
+ORD1047,2025-10-17,CUST127,PRD610,PeakLayer,Tshirt,XXL,Cotton,2643.33,0.21,express,2,Doğu Anadolu,7,3,1,0.33,0.23,0.17,0.26,0,0,4,2.0,8,1,0,1,2323.19,1
+ORD1048,2025-06-17,CUST218,PRD507,StrideUp,Tshirt,XS,Cotton-Modal,720.64,0.31,standard,3,Akdeniz,319,5,1,0.2,0.29,0.17,0.09,0,1,1,5.0,91,1,0,2,1095.52,0
+ORD1049,2025-10-15,CUST201,PRD518,UrbanFold,Jeans,30,Stretch Denim,2480.18,0.28,express,2,Karadeniz,5,2,0,0.0,0.12,0.07,0.2,0,0,3,2.0,61,0,0,1,1910.84,0
+ORD1050,2025-07-17,CUST127,PRD616,NordicWear,Tshirt,XXL,Cotton-Modal,2496.17,0.23,express,1,Güneydoğu Anadolu,116,5,0,0.0,0.17,0.16,0.21,0,0,5,3.0,6,1,0,1,1998.87,0
+ORD1051,2025-05-25,CUST134,PRD635,NordicWear,Jeans,30,Stretch Denim,1139.53,0.37,express,1,Ege,205,3,1,0.33,0.26,0.21,0.2,0,1,6,5.0,129,1,0,2,1488.82,0
+ORD1052,2025-10-02,CUST171,PRD651,BlueThread,Jacket,S,Wool Blend,1253.24,0.55,standard,4,Marmara,99,2,2,1.0,0.11,0.19,0.21,0,0,5,4.0,56,1,0,1,712.58,1
+ORD1053,2025-06-21,CUST101,PRD563,PeakLayer,Tshirt,M,Cotton,667.39,0.07,standard,4,İç Anadolu,57,1,1,1.0,0.15,0.08,0.13,0,0,2,4.0,4,0,0,1,688.46,1
+ORD1054,2025-05-24,CUST157,PRD502,StrideUp,Jeans,28,Denim,812.88,0.5,express,2,Ege,16,4,0,0.0,0.04,0.19,0.19,1,0,6,2.0,84,1,0,2,1019.4,0
+ORD1055,2025-10-31,CUST196,PRD650,NordicWear,Jeans,36,Denim,1009.4,0.58,express,2,Karadeniz,106,6,2,0.33,0.25,0.24,0.28,1,0,1,3.0,1,1,0,2,991.69,1
+ORD1056,2025-07-13,CUST132,PRD663,UrbanFold,Hoodie,XL,Fleece,1936.2,0.12,standard,3,Ege,117,2,1,0.5,0.19,0.08,0.24,0,0,2,4.0,9,1,0,1,1899.05,1
+ORD1057,2025-08-27,CUST130,PRD555,UrbanFold,Jeans,30,Denim,1101.86,0.28,standard,4,İç Anadolu,211,3,0,0.0,0.15,0.25,0.31,1,0,5,3.0,44,1,0,1,1034.29,0
+ORD1058,2025-09-11,CUST161,PRD648,UrbanFold,Hoodie,XL,Cotton-Poly,350.82,0.43,express,1,Akdeniz,142,2,0,0.0,0.15,0.09,0.17,0,0,6,3.0,187,1,0,3,625.44,0
+ORD1059,2025-07-10,CUST147,PRD528,NordicWear,Hoodie,XL,Fleece,1053.29,0.19,express,1,Akdeniz,123,2,1,0.5,0.24,0.11,0.17,0,0,1,2.0,4,1,0,1,940.59,1
+ORD1060,2025-08-11,CUST106,PRD527,PeakLayer,Sneaker,45,Leather,1257.07,0.67,express,1,Marmara,130,5,0,0.0,0.17,0.21,0.25,1,0,4,3.0,234,0,0,2,975.27,0
+ORD1061,2025-07-19,CUST110,PRD509,UrbanFold,Jacket,L,Nylon,1212.32,0.37,standard,2,Marmara,104,3,1,0.33,0.17,0.21,0.13,1,1,1,4.0,60,1,0,1,777.23,1
+ORD1062,2025-08-02,CUST121,PRD588,BlueThread,Jacket,S,Softshell,2829.95,0.34,express,3,Karadeniz,237,3,1,0.33,0.23,0.18,0.28,0,0,1,4.0,127,1,1,2,3784.02,1
+ORD1063,2025-09-02,CUST120,PRD627,NordicWear,Jacket,M,Wool Blend,2499.82,0.45,express,3,İç Anadolu,133,3,1,0.33,0.23,0.19,0.22,0,0,2,3.0,35,0,1,2,2847.68,1
+ORD1064,2025-08-06,CUST203,PRD602,PeakLayer,Jeans,38,Stretch Denim,307.69,0.04,standard,3,Doğu Anadolu,185,1,1,1.0,0.3,0.3,0.33,0,1,1,4.0,9,0,0,2,777.25,1
+ORD1065,2025-09-20,CUST193,PRD682,StrideUp,Sneaker,42,Mesh,2284.87,0.48,express,1,Doğu Anadolu,261,2,0,0.0,0.32,0.28,0.32,1,0,4,3.0,24,1,0,2,2450.95,0
+ORD1066,2025-10-02,CUST141,PRD534,UrbanFold,Hoodie,XL,Cotton-Poly,1459.07,0.35,express,1,Doğu Anadolu,103,4,3,0.75,0.2,0.16,0.1,0,1,2,3.0,85,1,0,1,1142.57,1
+ORD1067,2025-10-18,CUST183,PRD581,PeakLayer,Jeans,34,Stretch Denim,2746.38,0.35,standard,4,Akdeniz,414,0,0,0.0,0.19,0.11,0.21,1,1,2,2.0,77,1,0,1,2021.91,0
+ORD1068,2025-07-06,CUST160,PRD668,BlueThread,Jacket,L,Softshell,358.49,0.09,express,2,İç Anadolu,46,5,2,0.4,0.11,0.13,0.09,0,1,3,4.0,47,1,1,2,780.58,1
+ORD1069,2025-09-21,CUST162,PRD548,BlueThread,Hoodie,S,French Terry,842.68,0.47,express,1,Karadeniz,131,4,2,0.5,0.18,0.21,0.17,0,0,6,3.0,36,1,0,1,495.52,1
+ORD1070,2025-08-07,CUST107,PRD651,NordicWear,Hoodie,L,Cotton-Poly,1262.01,0.09,standard,1,Güneydoğu Anadolu,146,2,2,1.0,0.18,0.06,0.15,0,0,3,3.0,96,0,1,2,2511.08,1
+ORD1071,2025-05-25,CUST100,PRD562,UrbanFold,Sneaker,44,Mesh,1609.47,0.22,standard,5,İç Anadolu,702,3,2,0.67,0.1,0.13,0.17,1,0,4,3.0,38,0,0,1,1378.94,1
+ORD1072,2025-10-22,CUST191,PRD529,PeakLayer,Hoodie,XL,French Terry,768.16,0.3,express,1,İç Anadolu,107,5,2,0.4,0.13,0.17,0.09,1,0,6,5.0,15,0,1,3,1682.96,1
+ORD1073,2025-11-06,CUST137,PRD642,NordicWear,Tshirt,L,Cotton-Poly,873.14,0.28,standard,2,Ege,368,6,1,0.17,0.12,0.16,0.27,0,1,6,4.0,1,1,0,2,1500.52,0
+ORD1074,2025-09-23,CUST118,PRD527,BlueThread,Tshirt,XL,Cotton,347.62,0.41,standard,4,Güneydoğu Anadolu,140,1,0,0.0,0.07,0.13,0.05,0,0,4,1.0,125,0,0,2,492.79,0
+ORD1075,2025-09-07,CUST147,PRD657,UrbanFold,Sneaker,45,Mesh,1457.79,0.5,express,3,Güneydoğu Anadolu,52,3,0,0.0,0.17,0.2,0.22,1,0,1,4.0,16,1,0,1,850.81,0
+ORD1076,2025-10-17,CUST165,PRD661,PeakLayer,Sneaker,44,Synthetic,1575.82,0.38,express,2,Ege,49,4,1,0.25,0.33,0.17,0.34,0,1,4,2.0,24,0,0,2,2097.03,0
+ORD1077,2025-09-12,CUST108,PRD587,BlueThread,Jeans,30,Stretch Denim,534.15,0.27,express,1,Güneydoğu Anadolu,373,3,0,0.0,0.09,0.28,0.24,1,0,1,5.0,186,0,0,2,951.51,0
+ORD1078,2025-10-21,CUST193,PRD660,UrbanFold,Jeans,34,Stretch Denim,1530.84,0.13,standard,4,Doğu Anadolu,198,3,1,0.33,0.19,0.27,0.28,0,1,6,5.0,284,0,0,2,2837.38,0
+ORD1079,2025-07-13,CUST178,PRD600,StrideUp,Jeans,32,Denim,631.11,0.33,standard,3,Ege,336,4,1,0.25,0.27,0.24,0.27,1,0,3,4.0,27,0,0,3,1362.17,1
+ORD1080,2025-07-12,CUST136,PRD506,BlueThread,Hoodie,M,French Terry,684.0,0.14,standard,5,İç Anadolu,74,1,0,0.0,0.24,0.26,0.08,1,0,4,2.0,214,1,1,1,832.6,0
+ORD1081,2025-09-10,CUST145,PRD606,BlueThread,Tshirt,S,Cotton-Poly,1346.56,0.43,express,1,İç Anadolu,22,6,1,0.17,0.21,0.19,0.02,0,0,2,2.0,17,0,0,3,2479.87,0
+ORD1082,2025-11-08,CUST184,PRD673,NordicWear,Jacket,XL,Nylon,2127.95,0.37,express,2,Marmara,41,4,0,0.0,0.14,0.18,0.22,1,0,3,5.0,76,1,0,2,2898.71,0
+ORD1083,2025-08-21,CUST180,PRD683,BlueThread,Jacket,M,Nylon,1043.57,0.15,express,1,Ege,358,3,0,0.0,0.26,0.34,0.16,1,1,2,3.0,55,1,1,1,1136.07,0
+ORD1084,2025-05-21,CUST144,PRD580,BlueThread,Jeans,38,Denim,2027.54,0.14,express,2,Doğu Anadolu,258,1,0,0.0,0.31,0.25,0.34,0,0,6,,0,0,0,2,3656.57,0
+ORD1085,2025-09-10,CUST164,PRD535,UrbanFold,Jacket,S,Softshell,2551.19,0.31,express,1,Karadeniz,193,3,0,0.0,0.18,0.1,0.17,0,0,4,4.0,71,1,0,1,1970.84,0
+ORD1086,2025-06-04,CUST201,PRD687,BlueThread,Hoodie,XL,Fleece,691.03,0.26,standard,2,Marmara,29,1,0,0.0,0.19,0.23,0.15,1,0,6,3.0,103,1,1,1,670.63,0
+ORD1087,2025-07-07,CUST152,PRD651,BlueThread,Jeans,32,Stretch Denim,1081.92,0.56,express,3,Akdeniz,384,4,2,0.5,0.14,0.28,0.27,0,0,6,3.0,81,1,0,1,543.64,1
+ORD1088,2025-07-17,CUST143,PRD695,NordicWear,Sneaker,40,Leather,2429.12,0.15,standard,3,Akdeniz,88,2,0,0.0,0.24,0.31,0.26,0,0,3,4.0,452,1,0,2,4254.15,1
+ORD1089,2025-10-27,CUST211,PRD645,NordicWear,Tshirt,XS,Cotton,2011.95,0.17,standard,2,Ege,228,6,1,0.17,0.17,0.16,0.15,0,0,5,3.0,27,1,0,2,3406.74,0
+ORD1090,2025-10-20,CUST145,PRD512,UrbanFold,Hoodie,M,Cotton-Poly,1322.55,0.28,express,4,Doğu Anadolu,5,4,2,0.5,0.19,0.26,0.16,0,0,5,3.0,80,1,1,2,2064.94,1
+ORD1091,2025-09-10,CUST176,PRD634,StrideUp,Jeans,30,Denim,2672.99,0.37,standard,4,Güneydoğu Anadolu,61,1,1,1.0,0.21,0.18,0.44,0,0,4,,171,0,0,2,3608.66,1
+ORD1092,2025-08-01,CUST204,PRD516,NordicWear,Jacket,S,Nylon,907.53,0.2,express,1,Karadeniz,299,3,0,0.0,0.17,0.18,0.26,1,0,1,5.0,41,1,0,1,737.16,0
+ORD1093,2025-08-23,CUST195,PRD560,UrbanFold,Tshirt,XL,Cotton-Poly,2861.49,0.11,standard,4,Marmara,142,2,1,0.5,0.25,0.09,0.21,1,0,4,4.0,6,0,0,1,2784.98,1
+ORD1094,2025-07-30,CUST175,PRD638,PeakLayer,Tshirt,XL,Cotton-Poly,1538.2,0.08,standard,5,Akdeniz,266,2,1,0.5,0.2,0.22,0.22,0,0,3,1.0,99,1,0,2,2958.96,1
+ORD1095,2025-08-31,CUST192,PRD694,StrideUp,Tshirt,XL,Cotton-Modal,2714.54,0.13,express,1,Marmara,181,1,0,0.0,0.14,0.24,0.03,0,1,1,3.0,150,1,0,1,2371.38,0
+ORD1096,2025-09-16,CUST116,PRD521,NordicWear,Sneaker,42,Leather,2639.28,0.03,express,1,Doğu Anadolu,78,7,3,0.43,0.15,0.15,0.22,0,0,3,4.0,31,0,0,2,5329.16,1
+ORD1097,2025-09-02,CUST205,PRD503,UrbanFold,Jacket,L,Wool Blend,708.31,0.21,express,2,İç Anadolu,6,2,0,0.0,0.03,0.07,0.09,0,0,4,,15,0,1,2,1224.79,0
+ORD1098,2025-10-12,CUST161,PRD600,StrideUp,Jeans,30,Stretch Denim,2223.08,0.14,standard,3,Akdeniz,160,2,1,0.5,0.21,0.18,0.3,0,0,4,5.0,60,1,0,2,3963.72,1
+ORD1099,2025-07-15,CUST180,PRD626,BlueThread,Jacket,XL,Nylon,2533.27,0.4,express,3,Marmara,213,4,0,0.0,0.11,0.18,0.24,1,0,1,3.0,39,1,1,2,3043.94,0
+ORD1100,2025-06-29,CUST134,PRD577,BlueThread,Hoodie,L,French Terry,2198.99,0.19,express,2,Akdeniz,614,1,1,1.0,0.17,0.17,0.2,0,0,2,5.0,67,0,1,3,5422.68,1
+ORD1101,2025-11-09,CUST177,PRD683,StrideUp,Jacket,S,Nylon,2824.3,0.42,standard,4,Marmara,31,1,0,0.0,0.15,0.14,0.24,1,0,3,3.0,5,1,1,1,1689.44,0
+ORD1102,2025-09-16,CUST132,PRD640,PeakLayer,Hoodie,XL,Cotton-Poly,2418.13,0.14,express,2,İç Anadolu,443,0,0,0.0,0.2,0.15,0.07,0,0,1,3.0,18,1,0,2,4279.94,0
+ORD1103,2025-07-28,CUST121,PRD653,UrbanFold,Sneaker,45,Synthetic,1928.82,0.13,standard,3,Akdeniz,175,2,1,0.5,0.24,0.14,0.18,0,1,1,2.0,35,0,0,1,1690.7,1
+ORD1104,2025-10-09,CUST144,PRD567,StrideUp,Sneaker,44,Synthetic,2826.92,0.32,express,3,İç Anadolu,43,5,2,0.4,0.2,0.24,0.02,1,0,3,4.0,16,0,0,2,3867.46,1
+ORD1105,2025-10-01,CUST146,PRD562,StrideUp,Jeans,38,Stretch Denim,1260.12,0.27,express,1,Akdeniz,163,4,0,0.0,0.18,0.24,0.05,0,1,3,5.0,33,1,0,1,1136.19,0
+ORD1106,2025-07-17,CUST136,PRD636,UrbanFold,Tshirt,XXL,Cotton,393.52,0.11,standard,3,Akdeniz,137,2,1,0.5,0.21,0.24,0.21,0,0,4,3.0,19,0,0,1,353.11,1
+ORD1107,2025-09-28,CUST128,PRD632,UrbanFold,Hoodie,M,French Terry,2422.61,0.16,express,2,Akdeniz,106,1,0,0.0,0.23,0.21,0.11,0,1,5,3.0,147,0,0,1,2161.4,0
+ORD1108,2025-10-13,CUST196,PRD612,StrideUp,Tshirt,S,Cotton-Modal,575.93,0.64,express,2,Ege,327,4,2,0.5,0.21,0.09,0.15,0,0,2,4.0,93,1,0,1,342.68,1
+ORD1109,2025-06-28,CUST214,PRD621,StrideUp,Tshirt,XXL,Cotton,1255.53,0.04,standard,2,Akdeniz,50,1,1,1.0,0.14,0.22,0.35,0,0,3,4.0,31,0,0,1,1341.98,1
+ORD1110,2025-05-27,CUST192,PRD675,PeakLayer,Jeans,38,Stretch Denim,2850.81,0.12,standard,4,Doğu Anadolu,21,8,4,0.5,0.22,0.15,0.28,1,1,5,5.0,111,1,0,2,5100.83,1
+ORD1111,2025-06-09,CUST165,PRD668,NordicWear,Jacket,L,Softshell,2681.91,0.45,express,1,İç Anadolu,417,1,0,0.0,0.24,0.11,0.2,0,1,4,,49,1,1,1,1568.18,0
+ORD1112,2025-05-27,CUST161,PRD631,StrideUp,Sneaker,40,Mesh,1552.44,0.25,standard,4,İç Anadolu,119,0,0,0.0,0.2,0.33,0.36,1,1,2,5.0,0,1,0,2,2506.97,1
+ORD1113,2025-06-01,CUST105,PRD656,PeakLayer,Tshirt,S,Cotton-Poly,727.43,0.16,standard,5,Güneydoğu Anadolu,344,4,1,0.25,0.07,0.22,0.2,1,0,3,2.0,4,0,0,3,1998.0,0
+ORD1114,2025-07-30,CUST161,PRD537,NordicWear,Hoodie,S,French Terry,1738.78,0.35,express,1,Karadeniz,58,2,1,0.5,0.17,0.24,0.24,0,0,5,3.0,2,0,0,2,2321.26,1
+ORD1115,2025-07-10,CUST105,PRD555,PeakLayer,Sneaker,43,Synthetic,841.88,0.27,express,3,Akdeniz,17,9,6,0.67,0.11,0.23,0.24,1,1,6,4.0,22,0,0,2,1419.72,1
+ORD1116,2025-08-31,CUST178,PRD685,StrideUp,Jacket,S,Softshell,1820.17,0.33,standard,5,Güneydoğu Anadolu,88,4,0,0.0,0.22,0.21,0.13,0,0,6,3.0,170,1,1,2,2564.12,0
+ORD1117,2025-07-20,CUST173,PRD649,NordicWear,Hoodie,M,Cotton-Poly,720.76,0.52,standard,4,Karadeniz,109,3,1,0.33,0.26,0.18,0.22,1,0,2,3.0,10,1,1,2,837.73,1
+ORD1118,2025-08-26,CUST139,PRD542,BlueThread,Jacket,XL,Wool Blend,439.37,0.25,express,1,Marmara,357,3,2,0.67,0.2,0.21,0.18,1,0,4,3.0,34,1,1,2,826.38,1
+ORD1119,2025-07-25,CUST197,PRD677,BlueThread,Tshirt,XXL,Cotton-Poly,1422.79,0.39,standard,3,Akdeniz,13,3,0,0.0,0.15,0.12,0.27,0,0,4,3.0,99,1,0,2,1774.54,0
+ORD1120,2025-10-11,CUST101,PRD530,UrbanFold,Sneaker,40,Leather,1115.53,0.39,standard,2,Doğu Anadolu,176,2,0,0.0,0.23,0.18,0.24,0,0,2,4.0,90,0,0,1,758.94,0
+ORD1121,2025-07-21,CUST108,PRD539,UrbanFold,Tshirt,XS,Cotton-Modal,1301.96,0.15,standard,3,Güneydoğu Anadolu,118,4,1,0.25,0.16,0.17,0.08,0,0,6,3.0,48,1,0,1,1249.39,1
+ORD1122,2025-10-13,CUST193,PRD694,PeakLayer,Jeans,34,Stretch Denim,889.52,0.33,standard,4,İç Anadolu,27,3,1,0.33,0.2,0.25,0.29,0,0,2,4.0,53,0,0,1,751.85,1
+ORD1123,2025-11-09,CUST180,PRD681,BlueThread,Jeans,36,Denim,1015.5,0.3,express,1,İç Anadolu,533,5,2,0.4,0.24,0.23,0.38,1,1,2,3.0,105,1,0,2,1575.48,0
+ORD1124,2025-10-14,CUST173,PRD607,NordicWear,Sneaker,45,Mesh,1652.44,0.48,express,1,Karadeniz,9,2,0,0.0,0.15,0.19,0.35,1,0,1,3.0,48,0,0,1,1046.63,0
+ORD1125,2025-05-20,CUST171,PRD676,NordicWear,Hoodie,XXL,Fleece,931.95,0.21,standard,3,Güneydoğu Anadolu,170,6,1,0.17,0.24,0.22,0.09,0,0,1,2.0,287,1,0,1,982.45,0
+ORD1126,2025-10-08,CUST126,PRD636,NordicWear,Hoodie,XL,French Terry,946.97,0.42,express,1,Akdeniz,440,1,0,0.0,0.23,0.1,0.15,1,1,3,3.0,65,1,1,2,1322.38,0
+ORD1127,2025-09-02,CUST186,PRD675,BlueThread,Tshirt,L,Cotton-Modal,2164.85,0.16,express,3,İç Anadolu,22,4,1,0.25,0.11,0.13,0.19,1,0,4,4.0,6,0,0,1,1949.26,0
+ORD1128,2025-08-04,CUST151,PRD699,NordicWear,Hoodie,L,French Terry,2530.69,0.44,express,1,Doğu Anadolu,22,2,0,0.0,0.22,0.18,0.35,0,0,3,4.0,49,1,1,3,4259.5,0
+ORD1129,2025-08-24,CUST155,PRD661,PeakLayer,Tshirt,L,Cotton-Modal,434.94,0.27,standard,2,Akdeniz,155,4,1,0.25,0.14,0.22,0.06,1,0,5,4.0,86,0,0,1,386.45,0
+ORD1130,2025-08-04,CUST133,PRD525,NordicWear,Sneaker,44,Synthetic,2829.19,0.2,standard,2,Doğu Anadolu,72,3,0,0.0,0.18,0.29,0.36,0,0,2,5.0,101,0,0,1,2289.82,0
+ORD1131,2025-09-09,CUST112,PRD697,BlueThread,Tshirt,S,Cotton-Modal,2123.72,0.15,express,2,Karadeniz,7,3,0,0.0,0.29,0.15,0.2,0,0,2,3.0,2,0,0,2,3709.88,0
+ORD1132,2025-10-21,CUST193,PRD633,BlueThread,Tshirt,S,Cotton,2845.57,0.19,express,1,Karadeniz,102,2,1,0.5,0.19,0.24,0.2,1,0,4,3.0,14,0,0,1,2338.01,1
+ORD1133,2025-07-26,CUST218,PRD510,BlueThread,Sneaker,40,Synthetic,1525.89,0.33,standard,3,Doğu Anadolu,123,4,2,0.5,0.24,0.3,0.34,0,0,2,2.0,16,0,0,1,1259.41,1
+ORD1134,2025-07-14,CUST101,PRD575,UrbanFold,Jeans,36,Stretch Denim,396.01,0.14,standard,2,Karadeniz,351,4,0,0.0,0.26,0.39,0.35,1,0,6,3.0,5,1,0,1,419.96,0
+ORD1135,2025-06-06,CUST107,PRD568,UrbanFold,Tshirt,L,Cotton,541.77,0.05,standard,4,Doğu Anadolu,256,4,0,0.0,0.21,0.13,0.31,0,0,2,1.0,2,1,0,2,1203.65,0
+ORD1136,2025-09-18,CUST121,PRD679,StrideUp,Jacket,L,Nylon,2717.36,0.11,express,1,Güneydoğu Anadolu,200,4,0,0.0,0.26,0.12,0.16,1,0,4,,94,0,1,3,7327.71,0
+ORD1137,2025-07-15,CUST165,PRD686,BlueThread,Jacket,M,Wool Blend,1409.21,0.06,express,2,Ege,146,1,1,1.0,0.22,0.1,0.23,0,0,2,4.0,112,1,0,1,1493.78,1
+ORD1138,2025-06-17,CUST159,PRD681,NordicWear,Jeans,34,Stretch Denim,1457.47,0.52,express,2,Güneydoğu Anadolu,47,3,1,0.33,0.12,0.2,0.08,1,0,4,1.0,58,0,0,1,893.95,1
+ORD1139,2025-05-14,CUST135,PRD651,StrideUp,Jeans,36,Denim,1629.02,0.35,express,1,Güneydoğu Anadolu,5,3,1,0.33,0.23,0.27,0.32,0,0,5,3.0,14,0,0,1,1217.29,1
+ORD1140,2025-09-05,CUST115,PRD580,PeakLayer,Sneaker,42,Synthetic,2094.65,0.31,express,1,Karadeniz,320,3,0,0.0,0.22,0.13,0.19,0,0,5,,50,1,0,2,2985.61,0
+ORD1141,2025-08-18,CUST190,PRD588,BlueThread,Jeans,30,Stretch Denim,1351.73,0.1,standard,3,Karadeniz,16,2,0,0.0,0.06,0.2,0.34,0,0,1,4.0,8,1,0,1,1389.91,0
+ORD1142,2025-07-12,CUST217,PRD518,BlueThread,Tshirt,M,Cotton-Modal,2270.67,0.39,express,1,Doğu Anadolu,341,1,1,1.0,0.14,0.16,0.11,0,0,2,3.0,161,1,0,1,1534.76,1
+ORD1143,2025-08-20,CUST191,PRD564,UrbanFold,Sneaker,40,Synthetic,2936.99,0.09,standard,5,Karadeniz,74,9,3,0.33,0.12,0.12,0.36,0,0,1,3.0,3,1,0,2,5471.8,1
+ORD1144,2025-08-06,CUST179,PRD657,NordicWear,Sneaker,40,Synthetic,2839.83,0.1,express,1,Marmara,171,4,0,0.0,0.2,0.18,0.19,0,0,3,3.0,8,1,0,2,5163.9,0
+ORD1145,2025-06-19,CUST100,PRD570,BlueThread,Hoodie,S,Fleece,1906.12,0.19,express,1,Güneydoğu Anadolu,150,3,0,0.0,0.3,0.05,0.22,1,0,3,5.0,148,1,0,3,4708.61,0
+ORD1146,2025-10-20,CUST189,PRD586,BlueThread,Tshirt,M,Cotton-Poly,1178.35,0.07,express,2,Akdeniz,98,1,0,0.0,0.26,0.18,0.06,0,0,5,2.0,8,1,0,3,3513.98,0
+ORD1147,2025-09-15,CUST194,PRD621,PeakLayer,Tshirt,XL,Cotton-Poly,1490.11,0.2,standard,1,Ege,5,2,0,0.0,0.18,0.13,0.22,0,1,3,4.0,5,1,0,2,2425.02,0
+ORD1148,2025-11-05,CUST105,PRD639,StrideUp,Hoodie,S,French Terry,1373.04,0.39,express,1,Marmara,28,1,0,0.0,0.14,0.16,0.26,1,0,6,5.0,139,1,0,1,984.86,0
+ORD1149,2025-06-08,CUST212,PRD549,BlueThread,Hoodie,L,Cotton-Poly,757.7,0.05,standard,4,Marmara,27,2,0,0.0,0.25,0.25,0.16,0,0,1,1.0,268,1,1,1,961.77,0
+ORD1150,2025-07-28,CUST144,PRD512,StrideUp,Jeans,34,Stretch Denim,756.66,0.36,standard,4,Ege,21,4,1,0.25,0.23,0.38,0.24,1,0,6,3.0,99,1,0,1,614.73,1
+ORD1151,2025-10-05,CUST148,PRD536,UrbanFold,Hoodie,M,French Terry,2167.54,0.28,standard,4,Karadeniz,26,2,0,0.0,0.15,0.07,0.16,0,0,3,3.0,16,0,0,4,6292.22,0
+ORD1152,2025-11-04,CUST146,PRD667,UrbanFold,Sneaker,44,Mesh,986.26,0.14,standard,3,Ege,245,2,0,0.0,0.12,0.16,0.3,0,0,3,3.0,79,1,0,2,1739.97,0
+ORD1153,2025-10-24,CUST123,PRD518,StrideUp,Sneaker,42,Mesh,1988.34,0.01,standard,4,Güneydoğu Anadolu,398,6,1,0.17,0.14,0.17,0.29,0,0,1,2.0,5,1,0,1,2097.98,0
+ORD1154,2025-07-26,CUST172,PRD514,PeakLayer,Hoodie,S,Fleece,1345.12,0.18,express,1,Akdeniz,72,6,0,0.0,0.22,0.05,0.27,0,0,3,3.0,8,0,0,4,4471.76,0
+ORD1155,2025-10-24,CUST151,PRD698,BlueThread,Jeans,34,Stretch Denim,1143.01,0.18,express,2,Ege,261,3,1,0.33,0.23,0.22,0.13,0,0,6,3.0,60,1,0,2,2104.91,1
+ORD1156,2025-09-14,CUST204,PRD567,NordicWear,Hoodie,XL,French Terry,2445.66,0.47,express,1,Karadeniz,279,3,1,0.33,0.36,0.09,0.12,1,0,6,4.0,24,1,1,2,2753.83,1
+ORD1157,2025-07-28,CUST102,PRD574,NordicWear,Sneaker,42,Synthetic,2624.83,0.24,standard,4,Karadeniz,250,4,2,0.5,0.23,0.26,0.22,0,0,3,,14,1,0,2,4158.9,1
+ORD1158,2025-05-26,CUST162,PRD664,PeakLayer,Sneaker,42,Mesh,1679.01,0.06,standard,3,Karadeniz,328,5,1,0.2,0.18,0.23,0.14,0,1,1,2.0,227,1,0,2,3405.41,0
+ORD1159,2025-07-09,CUST178,PRD577,UrbanFold,Jacket,L,Wool Blend,1228.05,0.18,standard,3,Doğu Anadolu,127,2,1,0.5,0.15,0.04,0.04,1,0,2,4.0,32,1,1,2,2142.22,0
+ORD1160,2025-10-26,CUST105,PRD580,NordicWear,Jeans,34,Stretch Denim,2987.48,0.35,standard,3,Karadeniz,44,0,0,0.0,0.21,0.27,0.26,1,0,4,4.0,25,1,0,1,2097.19,0
+ORD1161,2025-06-16,CUST169,PRD561,NordicWear,Jeans,32,Denim,927.37,0.19,express,1,Ege,105,4,3,0.75,0.27,0.24,0.25,1,0,1,5.0,30,0,0,2,1717.03,1
+ORD1162,2025-06-16,CUST141,PRD678,PeakLayer,Jeans,36,Denim,628.07,0.07,express,1,Güneydoğu Anadolu,103,8,0,0.0,0.12,0.29,0.24,1,0,3,5.0,0,1,0,1,776.47,0
+ORD1163,2025-07-18,CUST145,PRD695,BlueThread,Jeans,38,Denim,2336.25,0.07,express,2,Güneydoğu Anadolu,106,4,1,0.25,0.15,0.17,0.18,1,0,4,2.0,29,0,0,2,4372.6,0
+ORD1164,2025-09-10,CUST218,PRD577,NordicWear,Hoodie,M,Fleece,1590.03,0.22,express,3,Güneydoğu Anadolu,314,9,1,0.11,0.21,0.14,0.24,1,0,6,5.0,13,1,0,3,3920.9,0
+ORD1165,2025-06-06,CUST121,PRD690,BlueThread,Tshirt,M,Cotton-Modal,1853.62,0.43,standard,5,İç Anadolu,40,3,0,0.0,0.24,0.11,0.27,0,0,6,3.0,81,1,0,2,2246.77,1
+ORD1166,2025-11-02,CUST211,PRD600,StrideUp,Jacket,XL,Nylon,1917.31,0.27,express,4,Marmara,155,1,0,0.0,0.2,0.13,0.18,1,0,1,3.0,40,1,0,1,1627.02,0
+ORD1167,2025-05-20,CUST162,PRD630,PeakLayer,Jacket,L,Nylon,1469.97,0.2,standard,3,Doğu Anadolu,175,4,2,0.5,0.12,0.1,0.28,0,0,1,3.0,7,1,1,1,1271.1,1
+ORD1168,2025-11-09,CUST167,PRD653,StrideUp,Sneaker,40,Leather,2883.26,0.34,standard,2,Marmara,106,1,0,0.0,0.23,0.14,0.26,0,0,3,4.0,72,0,0,3,5813.43,0
+ORD1169,2025-07-30,CUST176,PRD691,BlueThread,Tshirt,XS,Cotton,780.72,0.18,standard,5,Karadeniz,38,4,1,0.25,0.11,0.19,0.24,1,0,3,3.0,14,1,0,2,1494.86,0
+ORD1170,2025-08-21,CUST134,PRD618,BlueThread,Jeans,38,Denim,2872.42,0.26,express,1,Karadeniz,136,3,0,0.0,0.18,0.23,0.15,1,0,4,4.0,45,1,0,2,4381.01,0
+ORD1171,2025-08-28,CUST192,PRD605,NordicWear,Sneaker,44,Leather,1476.86,0.29,express,1,Akdeniz,76,5,0,0.0,0.16,0.22,0.23,1,0,2,4.0,24,1,0,1,1167.42,0
+ORD1172,2025-11-06,CUST191,PRD556,StrideUp,Hoodie,XL,Cotton-Poly,1532.41,0.38,express,3,Ege,92,5,0,0.0,0.28,0.05,0.15,1,0,5,5.0,15,1,0,2,2148.5,0
+ORD1173,2025-11-05,CUST112,PRD539,StrideUp,Jacket,L,Softshell,1695.47,0.51,standard,5,İç Anadolu,55,1,0,0.0,0.17,0.06,0.19,0,0,3,5.0,49,1,1,1,981.58,0
+ORD1174,2025-09-07,CUST200,PRD634,NordicWear,Hoodie,XXL,Cotton-Poly,2816.93,0.1,standard,4,Marmara,188,3,0,0.0,0.19,0.17,0.08,0,1,1,3.0,71,0,0,3,7854.59,0
+ORD1175,2025-06-15,CUST202,PRD667,PeakLayer,Hoodie,S,Cotton-Poly,855.22,0.16,standard,4,Karadeniz,5,2,0,0.0,0.19,0.09,0.2,1,0,2,4.0,100,1,1,3,2208.94,0
+ORD1176,2025-08-06,CUST200,PRD550,UrbanFold,Jacket,S,Softshell,851.97,0.25,express,1,Güneydoğu Anadolu,732,7,1,0.14,0.14,0.07,0.13,0,0,4,3.0,3,1,0,3,2035.51,0
+ORD1177,2025-09-29,CUST190,PRD587,StrideUp,Hoodie,S,Cotton-Poly,1873.93,0.09,standard,2,Ege,97,3,0,0.0,0.26,0.16,0.18,0,0,1,4.0,52,0,1,1,1824.05,0
+ORD1178,2025-10-11,CUST135,PRD694,StrideUp,Tshirt,S,Cotton,2181.35,0.13,express,1,Marmara,315,1,1,1.0,0.07,0.16,0.27,0,0,6,4.0,75,0,0,1,1948.13,1
+ORD1179,2025-08-29,CUST195,PRD541,PeakLayer,Tshirt,XXL,Cotton-Modal,1187.92,0.31,standard,3,İç Anadolu,220,3,0,0.0,0.18,0.2,0.17,0,0,2,1.0,86,0,0,3,2578.24,0
+ORD1180,2025-08-14,CUST105,PRD556,PeakLayer,Jacket,S,Wool Blend,2712.62,0.57,express,1,Karadeniz,58,3,0,0.0,0.19,0.11,0.22,0,0,5,5.0,38,0,1,1,1264.65,0
+ORD1181,2025-05-25,CUST165,PRD518,PeakLayer,Jeans,34,Stretch Denim,2859.6,0.09,standard,4,Marmara,107,5,1,0.2,0.16,0.22,0.34,0,0,3,2.0,21,1,0,1,2815.2,1
+ORD1182,2025-08-24,CUST122,PRD628,BlueThread,Tshirt,L,Cotton,1235.79,0.47,express,1,Marmara,298,2,0,0.0,0.03,0.19,0.19,1,0,5,3.0,35,0,0,2,1474.94,0
+ORD1183,2025-08-04,CUST108,PRD699,PeakLayer,Hoodie,S,French Terry,2909.18,0.24,standard,2,Akdeniz,611,4,0,0.0,0.15,0.14,0.02,0,0,6,5.0,43,0,0,4,9040.49,0
+ORD1184,2025-10-01,CUST140,PRD618,StrideUp,Sneaker,44,Synthetic,319.97,0.27,express,2,İç Anadolu,97,3,0,0.0,0.09,0.21,0.29,0,0,4,3.0,31,0,0,1,287.94,0
+ORD1185,2025-10-15,CUST158,PRD502,BlueThread,Tshirt,XXL,Cotton-Poly,1498.87,0.08,standard,5,Güneydoğu Anadolu,101,2,0,0.0,0.21,0.1,0.24,0,1,6,3.0,100,1,0,3,4310.11,0
+ORD1186,2025-10-27,CUST140,PRD556,PeakLayer,Hoodie,XL,Fleece,2087.26,0.32,express,1,Ege,115,5,0,0.0,0.18,0.04,0.1,0,0,2,3.0,48,1,1,1,1533.11,0
+ORD1187,2025-08-24,CUST137,PRD629,BlueThread,Tshirt,M,Cotton-Poly,2728.31,0.15,express,1,Akdeniz,260,3,0,0.0,0.18,0.13,0.16,0,0,2,4.0,37,1,0,2,4845.17,0
+ORD1188,2025-07-18,CUST190,PRD593,StrideUp,Hoodie,XL,Cotton-Poly,602.47,0.22,standard,5,Marmara,223,2,1,0.5,0.13,0.08,0.27,1,1,6,1.0,5,0,0,2,1159.68,1
+ORD1189,2025-09-01,CUST100,PRD524,NordicWear,Jeans,30,Stretch Denim,2328.85,0.4,standard,3,Karadeniz,161,6,2,0.33,0.21,0.26,0.31,1,0,2,3.0,8,0,0,2,3012.04,1
+ORD1190,2025-11-01,CUST219,PRD554,NordicWear,Sneaker,42,Synthetic,1632.74,0.23,express,1,Güneydoğu Anadolu,200,3,0,0.0,0.33,0.24,0.29,0,0,2,4.0,12,1,0,4,5074.9,0
+ORD1191,2025-05-27,CUST179,PRD601,StrideUp,Jacket,L,Softshell,431.31,0.18,express,2,Marmara,163,1,0,0.0,0.26,0.21,0.27,0,0,3,4.0,21,0,0,1,481.88,0
+ORD1192,2025-06-22,CUST166,PRD505,BlueThread,Hoodie,S,Cotton-Poly,1861.64,0.36,express,1,Güneydoğu Anadolu,184,2,1,0.5,0.21,0.09,0.14,0,1,1,1.0,152,0,0,1,1247.02,1
+ORD1193,2025-07-24,CUST178,PRD643,PeakLayer,Hoodie,XL,French Terry,1848.61,0.13,standard,5,Karadeniz,473,1,0,0.0,0.16,0.18,0.08,0,0,5,5.0,67,1,0,1,1631.55,0
+ORD1194,2025-07-21,CUST188,PRD579,NordicWear,Hoodie,L,Cotton-Poly,1440.95,0.15,express,1,Akdeniz,191,4,0,0.0,0.24,0.14,0.28,1,0,4,1.0,37,0,1,2,2506.18,0
+ORD1195,2025-06-19,CUST181,PRD643,PeakLayer,Sneaker,40,Synthetic,1509.54,0.19,standard,4,Doğu Anadolu,507,5,0,0.0,0.11,0.14,0.33,0,0,3,4.0,31,1,0,1,1427.65,0
+ORD1196,2025-05-21,CUST201,PRD695,NordicWear,Jacket,M,Softshell,1416.01,0.07,express,1,İç Anadolu,238,3,0,0.0,0.17,0.09,0.22,1,1,3,5.0,19,1,1,1,1331.05,0
+ORD1197,2025-08-16,CUST181,PRD576,StrideUp,Jeans,36,Denim,2574.95,0.08,standard,4,Marmara,80,1,1,1.0,0.05,0.31,0.24,0,1,2,5.0,100,0,0,2,4776.51,1
+ORD1198,2025-06-23,CUST151,PRD545,PeakLayer,Tshirt,XXL,Cotton-Modal,2037.04,0.33,standard,4,Akdeniz,575,3,0,0.0,0.2,0.16,0.1,0,0,5,3.0,75,1,0,3,4277.51,0
+ORD1199,2025-10-30,CUST111,PRD571,BlueThread,Sneaker,44,Mesh,938.15,0.17,express,3,İç Anadolu,363,3,0,0.0,0.26,0.08,0.02,0,1,6,5.0,0,1,0,2,1577.75,0
