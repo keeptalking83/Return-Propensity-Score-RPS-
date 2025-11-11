@@ -3,288 +3,362 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Return Propensity Score (RPS) - Prediction Interface</title>
+    <title>Return Propensity Score (RPS)</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <style>
-        .gradient-bg {
+        body {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            height: 100vh;
+            overflow: hidden;
+            font-size: 13px;
         }
-        .glass-effect {
+        .container {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            padding: 1rem;
+            gap: 1rem;
+        }
+        .header {
+            text-align: center;
+            color: white;
+        }
+        .main-grid {
+            flex: 1;
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            gap: 1rem;
+            overflow: hidden;
+        }
+        .card {
             background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(10px);
+            border-radius: 1rem;
+            padding: 1rem;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+            display: flex;
+            flex-direction: column;
         }
-        .risk-indicator {
-            transition: all 0.3s ease;
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
         }
-        .fade-in {
-            animation: fadeIn 0.5s ease-in;
+        .input-group {
+            display: flex;
+            flex-direction: column;
         }
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
+        label {
+            font-size: 10px;
+            font-weight: 600;
+            color: #374151;
+            margin-bottom: 2px;
+        }
+        input, select {
+            padding: 4px 8px;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            font-size: 12px;
+        }
+        input:focus, select:focus {
+            outline: none;
+            border-color: #667eea;
+            ring: 2px solid #667eea;
+        }
+        .section-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: #1f2937;
+            margin-bottom: 0.5rem;
+            padding-bottom: 0.25rem;
+            border-bottom: 2px solid #667eea;
+        }
+        .btn-predict {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 0.75rem;
+            border-radius: 0.75rem;
+            font-weight: 700;
+            font-size: 14px;
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s;
+            margin-top: auto;
+        }
+        .btn-predict:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+        }
+        .result-card {
+            display: none;
+            text-align: center;
+        }
+        .result-card.active {
+            display: block;
+        }
+        .risk-score {
+            font-size: 48px;
+            font-weight: 900;
+            margin: 1rem 0;
+        }
+        .risk-badge {
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            border-radius: 2rem;
+            color: white;
+            font-weight: 700;
+            font-size: 16px;
+            margin-bottom: 1rem;
+        }
+        .action-list {
+            text-align: left;
+            font-size: 11px;
+            max-height: 180px;
+            overflow-y: auto;
+        }
+        .action-item {
+            padding: 0.4rem;
+            background: #f3f4f6;
+            border-radius: 0.5rem;
+            margin-bottom: 0.4rem;
+            border-left: 3px solid #667eea;
+        }
+        .model-info {
+            background: #f9fafb;
+            padding: 0.75rem;
+            border-radius: 0.75rem;
+            font-size: 11px;
+            margin-top: 1rem;
+        }
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.4rem;
+        }
+        .checkbox-group {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .checkbox-group label {
+            margin: 0;
+            font-size: 11px;
         }
     </style>
 </head>
-<body class="gradient-bg min-h-screen p-6">
-    <div class="max-w-7xl mx-auto">
+<body>
+    <div class="container">
         <!-- Header -->
-        <div class="text-center text-white mb-8 fade-in">
-            <h1 class="text-5xl font-bold mb-2">🎯 Return Propensity Score</h1>
-            <p class="text-xl opacity-90">Real-time Order Return Risk Prediction System</p>
+        <div class="header">
+            <h1 style="font-size: 24px; font-weight: 800; margin-bottom: 4px;">🎯 Return Propensity Score</h1>
+            <p style="font-size: 12px; opacity: 0.9;">Real-time Order Return Risk Prediction</p>
         </div>
 
-        <!-- Main Container -->
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-            
-            <!-- Input Form - Left Side -->
-            <div class="lg:col-span-2 glass-effect rounded-2xl shadow-2xl p-8 fade-in">
-                <h2 class="text-2xl font-bold text-gray-800 mb-6">Order Information</h2>
+        <!-- Main Grid -->
+        <div class="main-grid">
+            <!-- Left: Form -->
+            <div class="card">
+                <h2 style="font-size: 16px; font-weight: 700; margin-bottom: 1rem; color: #1f2937;">Order Information</h2>
                 
-                <form id="predictionForm" class="space-y-6">
-                    
-                    <!-- Product Details -->
-                    <div class="bg-gray-50 p-6 rounded-xl">
-                        <h3 class="text-lg font-semibold text-gray-700 mb-4">Product Details</h3>
-                        <div class="grid grid-cols-2 gap-4">
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Brand</label>
-                                <select name="brand" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
-                                    <option value="UrbanFold">UrbanFold</option>
-                                    <option value="NordicWear">NordicWear</option>
-                                    <option value="PeakLayer">PeakLayer</option>
-                                    <option value="StrideUp">StrideUp</option>
-                                    <option value="BlueThread">BlueThread</option>
-                                </select>
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Category</label>
-                                <select name="category" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
-                                    <option value="Tshirt">T-Shirt</option>
-                                    <option value="Jeans">Jeans</option>
-                                    <option value="Sneaker">Sneaker</option>
-                                    <option value="Jacket">Jacket</option>
-                                    <option value="Hoodie">Hoodie</option>
-                                </select>
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Size</label>
-                                <select name="size" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
-                                    <option value="XS">XS</option>
-                                    <option value="S">S</option>
-                                    <option value="M">M</option>
-                                    <option value="L">L</option>
-                                    <option value="XL">XL</option>
-                                    <option value="XXL">XXL</option>
-                                    <option value="28">28</option>
-                                    <option value="30">30</option>
-                                    <option value="32">32</option>
-                                    <option value="36">36</option>
-                                    <option value="38">38</option>
-                                    <option value="40">40</option>
-                                    <option value="41">41</option>
-                                    <option value="42">42</option>
-                                    <option value="43">43</option>
-                                    <option value="44">44</option>
-                                    <option value="45">45</option>
-                                </select>
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Material</label>
-                                <select name="material" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
-                                    <option value="Cotton">Cotton</option>
-                                    <option value="Denim">Denim</option>
-                                    <option value="Leather">Leather</option>
-                                    <option value="Mesh">Mesh</option>
-                                    <option value="Synthetic">Synthetic</option>
-                                    <option value="Wool Blend">Wool Blend</option>
-                                    <option value="Cotton-Poly">Cotton-Poly</option>
-                                    <option value="Fleece">Fleece</option>
-                                </select>
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Price (₺)</label>
-                                <input type="number" name="price" value="1500" step="0.01" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Discount Rate (0-1)</label>
-                                <input type="number" name="discount_rate" value="0.15" step="0.01" min="0" max="1" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
-                            </div>
+                <form id="predictionForm" style="display: flex; flex-direction: column; height: 100%;">
+                    <!-- Product & Pricing -->
+                    <div class="section-title">Product & Pricing</div>
+                    <div class="form-grid">
+                        <div class="input-group">
+                            <label>Brand</label>
+                            <select name="brand">
+                                <option>UrbanFold</option>
+                                <option>NordicWear</option>
+                                <option>PeakLayer</option>
+                                <option>StrideUp</option>
+                                <option>BlueThread</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Category</label>
+                            <select name="category">
+                                <option>Tshirt</option>
+                                <option>Jeans</option>
+                                <option>Sneaker</option>
+                                <option>Jacket</option>
+                                <option>Hoodie</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Size</label>
+                            <select name="size">
+                                <option>S</option>
+                                <option>M</option>
+                                <option>L</option>
+                                <option>XL</option>
+                                <option>40</option>
+                                <option>41</option>
+                                <option>42</option>
+                                <option>43</option>
+                                <option>44</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Material</label>
+                            <select name="material">
+                                <option>Cotton</option>
+                                <option>Denim</option>
+                                <option>Leather</option>
+                                <option>Mesh</option>
+                                <option>Synthetic</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Price (₺)</label>
+                            <input type="number" name="price" value="1500" step="0.01">
+                        </div>
+                        <div class="input-group">
+                            <label>Discount Rate</label>
+                            <input type="number" name="discount_rate" value="0.15" step="0.01" min="0" max="1">
                         </div>
                     </div>
 
                     <!-- Historical Rates -->
-                    <div class="bg-gray-50 p-6 rounded-xl">
-                        <h3 class="text-lg font-semibold text-gray-700 mb-4">Historical Return Rates</h3>
-                        <div class="grid grid-cols-3 gap-4">
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Brand Return Rate</label>
-                                <input type="number" name="brand_return_rate" value="0.15" step="0.01" min="0" max="1" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Product Return Rate</label>
-                                <input type="number" name="product_return_rate" value="0.20" step="0.01" min="0" max="1" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Size Fit Mismatch Rate</label>
-                                <input type="number" name="size_fit_mismatch_rate" value="0.25" step="0.01" min="0" max="1" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
-                            </div>
+                    <div class="section-title">Historical Return Rates</div>
+                    <div class="form-grid">
+                        <div class="input-group">
+                            <label>Brand Return Rate</label>
+                            <input type="number" name="brand_return_rate" value="0.15" step="0.01" min="0" max="1">
+                        </div>
+                        <div class="input-group">
+                            <label>Product Return Rate</label>
+                            <input type="number" name="product_return_rate" value="0.20" step="0.01" min="0" max="1">
+                        </div>
+                        <div class="input-group">
+                            <label>Size Mismatch Rate</label>
+                            <input type="number" name="size_fit_mismatch_rate" value="0.25" step="0.01" min="0" max="1">
                         </div>
                     </div>
 
-                    <!-- Customer History -->
-                    <div class="bg-gray-50 p-6 rounded-xl">
-                        <h3 class="text-lg font-semibold text-gray-700 mb-4">Customer History</h3>
-                        <div class="grid grid-cols-4 gap-4">
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Account Age (days)</label>
-                                <input type="number" name="account_age_days" value="180" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Previous Orders</label>
-                                <input type="number" name="prev_orders" value="3" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Previous Returns</label>
-                                <input type="number" name="prev_returns" value="0" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Customer Return Rate</label>
-                                <input type="number" name="customer_return_rate" value="0.0" step="0.01" min="0" max="1" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
-                            </div>
+                    <!-- Customer -->
+                    <div class="section-title">Customer History</div>
+                    <div class="form-grid">
+                        <div class="input-group">
+                            <label>Account Age (days)</label>
+                            <input type="number" name="account_age_days" value="180">
+                        </div>
+                        <div class="input-group">
+                            <label>Previous Orders</label>
+                            <input type="number" name="prev_orders" value="3">
+                        </div>
+                        <div class="input-group">
+                            <label>Previous Returns</label>
+                            <input type="number" name="prev_returns" value="0">
+                        </div>
+                        <div class="input-group">
+                            <label>Customer Return Rate</label>
+                            <input type="number" name="customer_return_rate" value="0.0" step="0.01" min="0" max="1">
                         </div>
                     </div>
 
                     <!-- Shipping & Cart -->
-                    <div class="bg-gray-50 p-6 rounded-xl">
-                        <h3 class="text-lg font-semibold text-gray-700 mb-4">Shipping & Cart</h3>
-                        <div class="grid grid-cols-2 gap-4">
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Shipping Method</label>
-                                <select name="shipping_method" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
-                                    <option value="standard">Standard</option>
-                                    <option value="express">Express</option>
-                                </select>
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Days to Ship</label>
-                                <input type="number" name="days_to_ship" value="2" min="1" max="7" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Region</label>
-                                <select name="region" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
-                                    <option value="Marmara">Marmara</option>
-                                    <option value="Ege">Ege</option>
-                                    <option value="Akdeniz">Akdeniz</option>
-                                    <option value="İç Anadolu">İç Anadolu</option>
-                                    <option value="Karadeniz">Karadeniz</option>
-                                    <option value="Doğu Anadolu">Doğu Anadolu</option>
-                                    <option value="Güneydoğu Anadolu">Güneydoğu Anadolu</option>
-                                </select>
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Items in Cart</label>
-                                <input type="number" name="items_in_cart" value="2" min="1" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Cart Value (₺)</label>
-                                <input type="number" name="cart_value" value="3000" step="0.01" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">Images Count</label>
-                                <input type="number" name="images_count" value="4" min="1" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500">
-                            </div>
+                    <div class="section-title">Shipping & Cart</div>
+                    <div class="form-grid">
+                        <div class="input-group">
+                            <label>Shipping Method</label>
+                            <select name="shipping_method">
+                                <option>standard</option>
+                                <option>express</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Days to Ship</label>
+                            <input type="number" name="days_to_ship" value="2" min="1" max="7">
+                        </div>
+                        <div class="input-group">
+                            <label>Region</label>
+                            <select name="region">
+                                <option>Marmara</option>
+                                <option>Ege</option>
+                                <option>Akdeniz</option>
+                                <option>Karadeniz</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Items in Cart</label>
+                            <input type="number" name="items_in_cart" value="2" min="1">
+                        </div>
+                        <div class="input-group">
+                            <label>Cart Value (₺)</label>
+                            <input type="number" name="cart_value" value="3000" step="0.01">
+                        </div>
+                        <div class="input-group">
+                            <label>Images Count</label>
+                            <input type="number" name="images_count" value="4" min="1">
                         </div>
                     </div>
 
-                    <!-- Engagement & Flags -->
-                    <div class="bg-gray-50 p-6 rounded-xl">
-                        <h3 class="text-lg font-semibold text-gray-700 mb-4">Engagement & Flags</h3>
-                        <div class="grid grid-cols-3 gap-4">
-                            <div class="flex items-center">
-                                <input type="checkbox" name="size_guide_viewed" value="1" class="w-5 h-5 text-purple-600 rounded">
-                                <label class="ml-2 text-sm font-medium text-gray-700">Size Guide Viewed</label>
-                            </div>
-                            <div class="flex items-center">
-                                <input type="checkbox" name="size_reco_clicked" value="1" class="w-5 h-5 text-purple-600 rounded">
-                                <label class="ml-2 text-sm font-medium text-gray-700">Size Reco Clicked</label>
-                            </div>
-                            <div class="flex items-center">
-                                <input type="checkbox" name="return_policy_lenient" value="1" class="w-5 h-5 text-purple-600 rounded">
-                                <label class="ml-2 text-sm font-medium text-gray-700">Lenient Return Policy</label>
-                            </div>
-                            <div class="flex items-center">
-                                <input type="checkbox" name="seasonal" value="1" class="w-5 h-5 text-purple-600 rounded">
-                                <label class="ml-2 text-sm font-medium text-gray-700">Seasonal Product</label>
-                            </div>
+                    <!-- Engagement -->
+                    <div class="section-title">Engagement Flags</div>
+                    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; margin-bottom: 1rem;">
+                        <div class="checkbox-group">
+                            <input type="checkbox" name="size_guide_viewed" value="1" id="sg">
+                            <label for="sg">Size Guide</label>
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" name="size_reco_clicked" value="1" id="sr">
+                            <label for="sr">Size Reco</label>
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" name="return_policy_lenient" value="1" id="rp">
+                            <label for="rp">Lenient Policy</label>
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" name="seasonal" value="1" id="ss">
+                            <label for="ss">Seasonal</label>
                         </div>
                     </div>
 
-                    <!-- Submit Button -->
-                    <button type="submit" class="w-full bg-gradient-to-r from-purple-600 to-indigo-600 text-white py-4 rounded-xl font-semibold text-lg hover:from-purple-700 hover:to-indigo-700 transition-all shadow-lg hover:shadow-xl">
-                        🔮 Predict Return Risk
-                    </button>
+                    <button type="submit" class="btn-predict">🔮 Predict Return Risk</button>
                 </form>
             </div>
 
-            <!-- Results Panel - Right Side -->
-            <div class="lg:col-span-1 space-y-6">
+            <!-- Right: Results -->
+            <div class="card">
+                <h2 style="font-size: 16px; font-weight: 700; margin-bottom: 1rem; color: #1f2937;">Risk Assessment</h2>
                 
-                <!-- Risk Score Card -->
-                <div id="resultsCard" class="glass-effect rounded-2xl shadow-2xl p-6 hidden fade-in">
-                    <h2 class="text-xl font-bold text-gray-800 mb-4">Risk Assessment</h2>
-                    
-                    <!-- Risk Gauge -->
-                    <div class="relative mb-6">
-                        <canvas id="riskGauge" width="250" height="150"></canvas>
+                <!-- Initial State -->
+                <div id="initialState" style="text-align: center; padding: 2rem;">
+                    <div style="font-size: 48px; opacity: 0.3;">📊</div>
+                    <p style="color: #6b7280; margin-top: 1rem;">Fill the form and predict risk</p>
+                </div>
+
+                <!-- Results -->
+                <div id="resultsCard" class="result-card">
+                    <div class="risk-score" id="probabilityScore">--</div>
+                    <div class="risk-badge" id="riskBadge">-- RISK</div>
+                    <div style="height: 120px; position: relative; margin: 1rem 0;">
+                        <canvas id="riskGauge"></canvas>
                     </div>
-                    
-                    <!-- Risk Level Badge -->
-                    <div id="riskBadge" class="text-center mb-4">
-                        <span id="riskLevelText" class="inline-block px-6 py-2 rounded-full text-white font-bold text-lg"></span>
-                    </div>
-                    
-                    <!-- Probability Score -->
-                    <div class="bg-gray-50 rounded-xl p-4 mb-4">
-                        <div class="text-center">
-                            <div class="text-4xl font-bold text-gray-800" id="probabilityScore">--</div>
-                            <div class="text-sm text-gray-600 mt-1">Return Probability</div>
-                        </div>
-                    </div>
-                    
-                    <!-- Risk Message -->
-                    <div id="riskMessage" class="bg-blue-50 border-l-4 border-blue-500 p-4 rounded mb-4">
-                        <p class="text-sm text-blue-800"></p>
-                    </div>
-                    
-                    <!-- Recommended Actions -->
-                    <div class="mt-6">
-                        <h3 class="font-semibold text-gray-800 mb-3">Recommended Actions:</h3>
-                        <ul id="actionsList" class="space-y-2">
-                            <!-- Actions will be inserted here -->
-                        </ul>
+                    <div id="riskMessage" style="background: #eff6ff; padding: 0.75rem; border-radius: 0.5rem; font-size: 12px; margin-bottom: 1rem; border-left: 3px solid #3b82f6;"></div>
+                    <div>
+                        <div style="font-weight: 700; font-size: 12px; margin-bottom: 0.5rem; color: #1f2937;">Recommended Actions:</div>
+                        <div class="action-list" id="actionsList"></div>
                     </div>
                 </div>
 
-                <!-- Model Info Card -->
-                <div class="glass-effect rounded-2xl shadow-2xl p-6 fade-in">
-                    <h2 class="text-xl font-bold text-gray-800 mb-4">Model Information</h2>
-                    <div id="modelInfo" class="space-y-3 text-sm">
-                        <div class="flex justify-between">
-                            <span class="text-gray-600">Status:</span>
-                            <span id="modelStatus" class="font-semibold">Loading...</span>
-                        </div>
-                        <div class="flex justify-between">
-                            <span class="text-gray-600">Model Type:</span>
-                            <span id="modelType" class="font-semibold">--</span>
-                        </div>
-                        <div class="flex justify-between">
-                            <span class="text-gray-600">Total Features:</span>
-                            <span id="totalFeatures" class="font-semibold">--</span>
-                        </div>
+                <!-- Model Info -->
+                <div class="model-info" style="margin-top: auto;">
+                    <div style="font-weight: 700; margin-bottom: 0.5rem; color: #1f2937;">Model Status</div>
+                    <div class="info-row">
+                        <span style="color: #6b7280;">Status:</span>
+                        <span id="modelStatus" style="font-weight: 600;">Loading...</span>
+                    </div>
+                    <div class="info-row">
+                        <span style="color: #6b7280;">Model:</span>
+                        <span id="modelType" style="font-weight: 600;">--</span>
+                    </div>
+                    <div class="info-row">
+                        <span style="color: #6b7280;">Features:</span>
+                        <span id="totalFeatures" style="font-weight: 600;">--</span>
                     </div>
                 </div>
-
             </div>
         </div>
     </div>
@@ -293,26 +367,25 @@
         const API_URL = 'http://localhost:5001';
         let riskChart = null;
 
-        // Check model status on load
+        // Check model status
         async function checkModelStatus() {
             try {
                 const response = await fetch(`${API_URL}/health`);
                 const data = await response.json();
                 document.getElementById('modelStatus').textContent = data.model_loaded ? '✓ Ready' : '✗ Not Loaded';
-                document.getElementById('modelStatus').className = data.model_loaded ? 'font-semibold text-green-600' : 'font-semibold text-red-600';
+                document.getElementById('modelStatus').style.color = data.model_loaded ? '#10b981' : '#ef4444';
                 
-                // Get model info
                 const infoResponse = await fetch(`${API_URL}/model_info`);
                 const infoData = await infoResponse.json();
                 document.getElementById('modelType').textContent = infoData.model_type || '--';
                 document.getElementById('totalFeatures').textContent = infoData.total_features || '--';
             } catch (error) {
                 document.getElementById('modelStatus').textContent = '✗ API Offline';
-                document.getElementById('modelStatus').className = 'font-semibold text-red-600';
+                document.getElementById('modelStatus').style.color = '#ef4444';
             }
         }
 
-        // Initialize risk gauge
+        // Initialize gauge
         function initializeRiskGauge() {
             const ctx = document.getElementById('riskGauge').getContext('2d');
             riskChart = new Chart(ctx, {
@@ -336,7 +409,7 @@
             });
         }
 
-        // Update risk gauge
+        // Update gauge
         function updateRiskGauge(probability, color) {
             const percentage = probability * 100;
             riskChart.data.datasets[0].data = [percentage, 100 - percentage];
@@ -351,7 +424,6 @@
             const formData = new FormData(e.target);
             const data = {};
             
-            // Convert form data to object
             for (let [key, value] of formData.entries()) {
                 if (e.target.elements[key].type === 'checkbox') {
                     data[key] = e.target.elements[key].checked ? 1 : 0;
@@ -362,22 +434,18 @@
                 }
             }
             
-            // Set defaults for checkboxes not checked
             const checkboxes = ['size_guide_viewed', 'size_reco_clicked', 'return_policy_lenient', 'seasonal'];
             checkboxes.forEach(cb => {
                 if (!(cb in data)) data[cb] = 0;
             });
             
-            // Set defaults for optional fields
             data.rating_last_purchase = 0;
             data.review_len_chars = 0;
             
             try {
                 const response = await fetch(`${API_URL}/predict`, {
                     method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json'
-                    },
+                    headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify(data)
                 });
                 
@@ -393,44 +461,32 @@
             }
         });
 
-        // Display prediction results
+        // Display results
         function displayResults(result) {
-            document.getElementById('resultsCard').classList.remove('hidden');
+            document.getElementById('initialState').style.display = 'none';
+            document.getElementById('resultsCard').classList.add('active');
             
-            // Update probability score
-            document.getElementById('probabilityScore').textContent = result.return_probability_percent.toFixed(2) + '%';
+            document.getElementById('probabilityScore').textContent = result.return_probability_percent.toFixed(1) + '%';
             
-            // Update risk level badge
-            const riskLevelText = document.getElementById('riskLevelText');
-            riskLevelText.textContent = result.risk_level + ' RISK';
-            riskLevelText.style.backgroundColor = result.risk_color;
+            const badge = document.getElementById('riskBadge');
+            badge.textContent = result.risk_level + ' RISK';
+            badge.style.backgroundColor = result.risk_color;
             
-            // Update risk message
-            document.getElementById('riskMessage').querySelector('p').textContent = result.risk_message;
+            document.getElementById('riskMessage').textContent = result.risk_message;
             
-            // Update gauge
             updateRiskGauge(result.return_probability, result.risk_color);
             
-            // Update actions list
             const actionsList = document.getElementById('actionsList');
             actionsList.innerHTML = '';
             result.recommended_actions.forEach(action => {
-                const li = document.createElement('li');
-                li.className = 'flex items-start';
-                li.innerHTML = `
-                    <span class="text-green-500 mr-2">✓</span>
-                    <span class="text-sm text-gray-700">${action}</span>
-                `;
-                actionsList.appendChild(li);
+                const div = document.createElement('div');
+                div.className = 'action-item';
+                div.textContent = '✓ ' + action;
+                actionsList.appendChild(div);
             });
-            
-            // Scroll to results on mobile
-            if (window.innerWidth < 1024) {
-                document.getElementById('resultsCard').scrollIntoView({ behavior: 'smooth' });
-            }
         }
 
-        // Initialize on page load
+        // Initialize
         window.addEventListener('load', () => {
             checkModelStatus();
             initializeRiskGauge();
@@ -438,4 +494,3 @@
     </script>
 </body>
 </html>
-

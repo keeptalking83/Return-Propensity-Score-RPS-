@@ -28,3 +28,6 @@ Thumbs.db
 # Model files (optional - uncomment if you want to exclude large model files)
 # rps_model.pkl
 
+# LinkedIn post (personal notes)
+LINKEDIN_POST.md
+
